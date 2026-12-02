@@ -6,10 +6,7 @@ from database import koneksi
 PRODI = [
     "Teknik Informatika",
     "Sistem Informasi",
-    "Manajemen",
-    "Akuntansi",
-    "Teknik Sipil",
-    "Lainnya",
+    "Teknologi Informasi",
 ]
 
 CSS = """
